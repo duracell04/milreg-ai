@@ -50,6 +50,10 @@ Before collecting real usage data, stakeholders should define:
 - who may review aggregated analytics;
 - how insights may feed back into training or document improvement.
 
+## Related public research
+
+Elias Schneider’s [2026 *stratos* study](https://www.vtg.admin.ch/dam/de/sd-web/uji651MxL5mW/stratos_zeitschrift_2_26.pdf#page=43) ([author’s summary](https://www.linkedin.com/posts/elias-schneider-95b757164_stratos-2-27-forschung-schneider-eo-ugcPost-7538565088304136193-Wuhf/)) reports an association between entrepreneurial orientation and perceived unit performance among 217 survey respondents (r = 0.614). The cross-sectional, self-reported study is organisational context only: it does not evaluate MILREG AI, access to regulations, or the effects of analytics.
+
 ## Military Decision Points
 
 Formal decisions are required before:
